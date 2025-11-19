@@ -2,6 +2,8 @@
 
 Windows için basit bir sistem bilgi paneli uygulaması. PowerShell ile yazıldı ve tek bir .exe dosyası olarak derlenebiliyor.
 
+![Ekran Görüntüsü](ss.png)
+
 ## Özellikler
 
 - Sistem bilgileri (CPU, RAM, Disk, GPU)
