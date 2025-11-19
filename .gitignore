@@ -1,0 +1,17 @@
+# Executable files
+*.exe
+*.EXE
+
+# Icon files
+*.ico
+
+# Temporary files
+*.tmp
+*.log
+
+# Build artifacts
+TW INFO*.exe
+
+# PowerShell module cache
+*.psm1
+
